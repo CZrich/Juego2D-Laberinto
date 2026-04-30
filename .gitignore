@@ -1,0 +1,53 @@
+# Unity.gitignore oficial de GitHub (adaptado)
+# https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Capturas de memoria (sensibles y grandes)
+/[Mm]emoryCaptures/
+
+# Grabaciones
+/[Rr]ecordings/
+
+# JetBrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.svd
+*.pdb
+*.mdb
+
+# Archivos Unity generados
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Builds
+*.apk
+*.unitypackage
+*.app
+
+# Addressables
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# StreamingAssets temporales
+/[Aa]ssets/[Ss]treamingAssets/aa*
+
+# Otros
+*.log
+*.blend1
