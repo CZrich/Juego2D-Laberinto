@@ -1,6 +1,12 @@
 # Unity.gitignore oficial de GitHub (adaptado)
 # https://github.com/github/gitignore/blob/main/Unity.gitignore
 
+# --- TextMesh Pro ---
+# Ignora la carpeta principal de TextMesh Pro en Assets
+/[Aa]ssets/[Tt]ext[Mm]esh[ ] [Pp]ro/
+
+# Ignora los recursos generados y ejemplos (opcional, pero recomendado si son muchos)
+/[Aa]ssets/TextMesh*Pro/
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -11,7 +17,7 @@
 
 # Capturas de memoria (sensibles y grandes)
 /[Mm]emoryCaptures/
-
+/TextMesh Pro
 # Grabaciones
 /[Rr]ecordings/
 
